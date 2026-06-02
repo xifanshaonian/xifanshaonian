@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, 我是 [你的名字]
+专注 [你的方向：前端/后端/AI/小程序/设计...]
 
-<!--
-**xifanshaonian/xifanshaonian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 精选项目（我的最强作品）
+这里会自动展示你 Pin 的置顶项目
 
-Here are some ideas to get you started:
+### 📂 项目分类
+- 🎖 **核心作品**
+  - [项目1](链接) - 一句话介绍
+  - [项目2](链接) - 一句话介绍
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠 实用工具
+  - [工具1](链接)
+  - [工具2](链接)
+
+- 📚 学习笔记
+  - [笔记1](链接)
+
+### ⚡ 技能栈
+HTML / CSS / JS / Python / Java / React / ...
+
+### 📫 联系我
+- 掘金/知乎/公众号：XXX
+- 邮箱：XXX@xxx.com
